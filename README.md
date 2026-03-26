@@ -1,0 +1,1 @@
+# smart-flashcard-quiz-generator
