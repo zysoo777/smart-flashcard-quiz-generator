@@ -2,6 +2,6 @@
 
 This project is an AI study helper that helps students turn their notes into flashcards and quizzes.
 
-I created `project-log.md` and `project-initial-design.md` on March 26.
+## Final Report
 
-I will continue improving this project based on my plan and do my best to keep updating it.
+[Here is my final report](final-report.md)
